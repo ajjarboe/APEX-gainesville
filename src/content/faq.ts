@@ -40,11 +40,13 @@ export const faqSections = [
         ],
       },
       {
-        question: "Policies for children and minors (Gainesville)",
+        question: "Policies for Children & Minors (Gainesville)",
         answer: [
-          "A parent or guardian must be present at the first visit for anyone 14 and under, and must fill out the liability waiver for any student under 18.",
-          "Children attending class must possess the maturity and bodily awareness required to participate safely without disruption.",
-          "Minors **16 and up** may participate in any class style. APEX, FIT, FLOW 2, and Sweat Heat & Beatz: **13+** (music may contain mature content). FLOW 1 and YIN: **11+**, with a parent or guardian in the room for ages 11–13.",
+          "Any student under 18 needs a parent or legal guardian with them at their first visit. Under Florida law, only a parent or legal guardian can sign a waiver for someone under 18, so the minor and the parent or guardian both sign a paper copy of the [liability waiver](https://radcollective.us/docs/RAD-Collective-Liability-Waiver-November-2026.pdf) at the front desk.",
+          "Parents do not need to stay for class.",
+          "Clients **14 and older** are welcome to all APEX classes.",
+          "Students must have the maturity and body awareness to take class safely without disrupting others. We reserve the right to ask a parent or guardian to be present during classes attended by a minor.",
+          "Please be aware that music may contain mature content.",
         ],
       },
       {
