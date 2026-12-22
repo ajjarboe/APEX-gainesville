@@ -131,6 +131,7 @@ export const freezeForm = membershipFormSchema.parse({
   title: "Freeze my membership",
   lede: "We will miss you while you're away. Tell us the dates and we will hold your spot.",
   terms: [
+    "**A special note for annual members:** you can pause for any length of time, starting today or on a future date. Freezes cannot be retroactive.",
     "Your membership dues continue while your account is frozen. When you come back, your dues are **$0.00 for the same length of time** you were away.",
     "Cancellations are not permitted directly following a freeze.",
     `Want to come back early? Email [${earlyReturnEmail}](mailto:${earlyReturnEmail}) with your new return date.`,
