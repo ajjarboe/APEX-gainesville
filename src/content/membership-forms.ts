@@ -131,8 +131,9 @@ export const freezeForm = membershipFormSchema.parse({
   title: "Freeze my membership",
   lede: "We will miss you while you're away. Tell us the dates and we will hold your spot.",
   terms: [
-    "Your membership dues continue while your account is frozen. When you come back, your dues are **$0.00 for the same length of time** you were away.",
-    "Cancellations are not permitted directly following a freeze.",
+    "**Monthly members:** there is a **$5 hold fee** for each month your account is frozen. Your regular membership dues start again when you return.",
+    "Monthly freezes run **bill date to bill date**, for example August 1st to September 1st, or August 1st to December 1st. We do not allow partial-month freezes.",
+    "You cannot cancel during your freeze months, and cancellations are not permitted directly following a freeze.",
     `Want to come back early? Email [${earlyReturnEmail}](mailto:${earlyReturnEmail}) with your new return date.`,
     "**A special note for annual members:** you can pause for any length of time, starting today or on a future date. Freezes cannot be retroactive.",
   ],
@@ -145,6 +146,7 @@ export const freezeForm = membershipFormSchema.parse({
       label: "Date you would like to start the freeze",
       type: "date",
       required: true,
+      hint: "Monthly members: use your billing date. Annual members: today or any later date.",
     }),
     formFieldSchema.parse({
       name: "freeze_return",
@@ -152,8 +154,23 @@ export const freezeForm = membershipFormSchema.parse({
       label: "Date you will return",
       type: "date",
       required: true,
+      hint: "Monthly members: also a billing date. The freeze lasts from start date to this date.",
     }),
     feedback,
+    formFieldSchema.parse({
+      name: "hold_fee_ack",
+      id: "f-hold-fee",
+      label: "If I am a monthly member, I understand I will be charged a $5 hold fee for each month I am frozen.",
+      type: "checkbox",
+      required: true,
+    }),
+    formFieldSchema.parse({
+      name: "no_cancel_ack",
+      id: "f-no-cancel",
+      label: "I understand I cannot cancel during my freeze months.",
+      type: "checkbox",
+      required: true,
+    }),
   ],
 });
 
