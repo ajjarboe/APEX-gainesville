@@ -44,31 +44,36 @@ export const pricingGroups: Group[] = [
   },
   {
     id: "membership",
-    title: "Autopay Memberships",
+    title: "Monthly APEX Memberships",
     note: [CANCELLATION],
     tiers: [
       { key: "monthly8", name: "8 classes a month", term: "per month" },
       { key: "monthlyUnlimited", name: "Unlimited", term: "per month", feature: true },
-      { key: "annualUnlimited", name: "Unlimited", term: "per year" },
     ],
   },
   {
     id: "infinity",
-    title: "Infinity Memberships",
-    note: [CANCELLATION, "Class allotments don't roll over."],
+    title: "Monthly Infinity Memberships",
+    note: [CANCELLATION],
     tiers: [
       {
+        key: "foundingApexRitual",
+        name: "APEX + RITUAL Unlimited",
+        term: "per month",
+        save: "Save $169/mo",
+      },
+      {
         key: "infinityUnlimited",
-        name: "APEX Unlimited + yoga pod Unlimited",
+        name: "APEX + yoga pod Unlimited",
         term: "per month",
         save: "Save $139/mo",
         feature: true,
       },
       {
-        key: "infinityAnnual",
-        name: "APEX Unlimited + yoga pod Unlimited",
-        term: "per year",
-        save: "Save $518 vs monthly",
+        key: "foundingRadPass",
+        name: "RAD PASS: APEX + RITUAL + yoga pod Unlimited",
+        term: "per month",
+        save: "Save $298/mo",
       },
     ],
   },
@@ -80,6 +85,25 @@ export const pricingGroups: Group[] = [
       { key: "dropIn", name: "Drop In Class", term: "per class" },
       { key: "pack5", name: "5 Class Pack", term: "per pack" },
       { key: "pack10", name: "10 Class Pack", term: "per pack" },
+      { key: "oneMonth", name: "Unlimited, no contract", term: "for 1 month" },
+    ],
+  },
+  {
+    id: "annual",
+    title: "Annual Memberships",
+    tiers: [
+      {
+        key: "annualUnlimited",
+        name: "APEX Unlimited",
+        term: "per year",
+        save: "Save $458 vs monthly",
+      },
+      {
+        key: "infinityAnnual",
+        name: "APEX + yoga pod Unlimited",
+        term: "per year",
+        save: "Save $518 vs monthly",
+      },
     ],
   },
 ];

@@ -34,6 +34,21 @@ export const offerings = {
   }),
   pack5: offeringSchema.parse({ id: "ZPijo2JO5i7PfvgsN9J6", price: 195, label: "5 Class Pack" }),
   pack10: offeringSchema.parse({ id: "OpEiOaYlR1cx97dhQhcl", price: 370, label: "10 Class Pack" }),
+  oneMonth: offeringSchema.parse({
+    id: "XMchRgfbXb2pVTzTdLDC",
+    price: 260,
+    label: "One Month Unlimited",
+  }),
+  foundingApexRitual: offeringSchema.parse({
+    id: "RhFpl9K66DKUStbQkZ7I",
+    price: 249,
+    label: "Founding Infinity — APEX + RITUAL Unlimited",
+  }),
+  foundingRadPass: offeringSchema.parse({
+    id: "iGMv6Hk8rRMgRKym5xIW",
+    price: 289,
+    label: "Founding RAD PASS — APEX + RITUAL + yoga pod Unlimited",
+  }),
   infinityUnlimited: offeringSchema.parse({
     id: "V0t0JlEJzCmnZbKyclcR",
     price: 259,
@@ -60,7 +75,12 @@ export const warmupWaves: OfferingKey[][] = [
 ];
 
 /** Infinity checkouts take longer to settle. */
-export const comboKeys = ["infinityUnlimited", "infinityAnnual"] as const;
+export const comboKeys = [
+  "foundingApexRitual",
+  "infinityUnlimited",
+  "foundingRadPass",
+  "infinityAnnual",
+] as const;
 
 export function checkoutHref(key: OfferingKey) {
   return `${ARKETA_CHECKOUT}${offerings[key].id}`;
