@@ -47,7 +47,6 @@ export const pricingGroups: Group[] = [
     title: "Autopay Memberships",
     note: [CANCELLATION],
     tiers: [
-      { key: "monthly4", name: "4 classes a month", term: "per month" },
       { key: "monthly8", name: "8 classes a month", term: "per month" },
       { key: "monthlyUnlimited", name: "Unlimited", term: "per month", feature: true },
       { key: "annualUnlimited", name: "Unlimited", term: "per year" },
@@ -59,29 +58,17 @@ export const pricingGroups: Group[] = [
     note: [CANCELLATION, "Class allotments don't roll over."],
     tiers: [
       {
-        key: "infinity4x8",
-        name: "APEX 4 Class + yoga pod 8 Class",
-        term: "per month",
-        save: "Save $39/mo",
-      },
-      {
-        key: "infinity8x8",
-        name: "APEX 8 Class + yoga pod 8 Class",
-        term: "per month",
-        save: "Save $59/mo",
-      },
-      {
         key: "infinityUnlimited",
         name: "APEX Unlimited + yoga pod Unlimited",
         term: "per month",
-        save: "Save $79/mo",
+        save: "Save $139/mo",
         feature: true,
       },
       {
         key: "infinityAnnual",
         name: "APEX Unlimited + yoga pod Unlimited",
         term: "per year",
-        save: "Save $629 vs monthly",
+        save: "Save $518 vs monthly",
       },
     ],
   },

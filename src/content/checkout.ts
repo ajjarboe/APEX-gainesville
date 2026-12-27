@@ -12,11 +12,6 @@ export const offerings = {
     price: 60,
     label: "8 Classes for $60 in 30 Days",
   }),
-  monthly4: offeringSchema.parse({
-    id: "HDcSJM19Fm23TSOiUGuL",
-    price: 139,
-    label: "Monthly 4 Class",
-  }),
   monthly8: offeringSchema.parse({
     id: "U5KpzKgIeABIzVl7K5yW",
     price: 189,
@@ -29,7 +24,7 @@ export const offerings = {
   }),
   annualUnlimited: offeringSchema.parse({
     id: "FfUnQoAxe8asSggUwbTW",
-    price: 2299,
+    price: 2290,
     label: "Annual Unlimited",
   }),
   dropIn: offeringSchema.parse({
@@ -39,24 +34,14 @@ export const offerings = {
   }),
   pack5: offeringSchema.parse({ id: "ZPijo2JO5i7PfvgsN9J6", price: 195, label: "5 Class Pack" }),
   pack10: offeringSchema.parse({ id: "OpEiOaYlR1cx97dhQhcl", price: 370, label: "10 Class Pack" }),
-  infinity4x8: offeringSchema.parse({
-    id: "PgvcyH0YglXcyAF9fp3P",
-    price: 229,
-    label: "Monthly Infinity — APEX 4 Class + yoga pod 8 Class",
-  }),
-  infinity8x8: offeringSchema.parse({
-    id: "rBFLfmOmjsiWHUZ2P9MI",
-    price: 259,
-    label: "Monthly Infinity — APEX 8 Class + yoga pod 8 Class",
-  }),
   infinityUnlimited: offeringSchema.parse({
-    id: "vNC7l8uPbTXTUt8kT0zY",
-    price: 319,
+    id: "V0t0JlEJzCmnZbKyclcR",
+    price: 259,
     label: "Monthly Infinity — APEX Unlimited + yoga pod Unlimited",
   }),
   infinityAnnual: offeringSchema.parse({
     id: "xstmrMzhuTwLRyNIDF1t",
-    price: 3199,
+    price: 2590,
     label: "Annual Infinity — APEX Unlimited + yoga pod Unlimited",
   }),
 } as const;
@@ -75,7 +60,7 @@ export const warmupWaves: OfferingKey[][] = [
 ];
 
 /** Infinity checkouts take longer to settle. */
-export const comboKeys = ["infinity4x8", "infinity8x8", "infinityUnlimited", "infinityAnnual"] as const;
+export const comboKeys = ["infinityUnlimited", "infinityAnnual"] as const;
 
 export function checkoutHref(key: OfferingKey) {
   return `${ARKETA_CHECKOUT}${offerings[key].id}`;
